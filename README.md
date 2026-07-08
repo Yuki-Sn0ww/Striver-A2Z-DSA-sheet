@@ -9,7 +9,7 @@ Optimal solutions for every problem in [Striver's A2Z DSA Sheet](https://takeufo
 | # | Topic | Problems | Status |
 |---|-------|----------|--------|
 | 1 | [Arrays — Easy](#arrays--easy) | 14 | 14 / 14 ✅ |
-| 2 | [Arrays — Medium](#arrays--medium) | 14 | 6 / 14 |
+| 2 | [Arrays — Medium](#arrays--medium) | 14 | 8 / 14 |
 | 3 | Arrays — Hard | 12 | Coming Soon |
 | 4 | Binary Search | 32 | Coming Soon |
 | 5 | Strings | 15 | Coming Soon |
@@ -60,8 +60,8 @@ Optimal solutions for every problem in [Striver's A2Z DSA Sheet](https://takeufo
 | 4 | Maximum Subarray Sum | Kadane's Algorithm | O(n) | O(1) | [Link](Arrays/medium/max_subarray_sum.cpp) |
 | 5 | Best Time to Buy and Sell Stock | Single Pass | O(n) | O(1) | [Link](Arrays/medium/buy_and_sell_stock.cpp) |
 | 6 | Rearrange Array Elements by Sign | Separate & Merge | O(n) | O(n) | [Link](Arrays/medium/rearrange_by_sign.cpp) |
-| 7 | Next Permutation | — | — | — | — |
-| 8 | Leaders in an Array | — | — | — | — |
+| 7 | Next Permutation | In-place algorithm | O(n) | O(1) | [Link](Arrays/medium/next_permutation.cpp) |
+| 8 | Leaders in an Array | Traverse from Right | O(n) | O(n) | [Link](Arrays/medium/leaders_in_array.cpp) |
 | 9 | Longest Consecutive Sequence | — | — | — | — |
 | 10 | Set Matrix Zeros | — | — | — | — |
 | 11 | Rotate Image by 90 Degrees | — | — | — | — |
@@ -79,7 +79,7 @@ Striver-A2Z-DSA-sheet/
 ├── .gitignore
 └── Arrays/
     ├── easy/    (14 problems ✅)
-    └── medium/  (6 / 14 solved)
+    └── medium/  (8 / 14 solved)
 ```
 
 ## 🔗 Resources
